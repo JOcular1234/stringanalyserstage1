@@ -152,3 +152,8 @@ export const deleteString = (req, res) => {
   stringData.splice(index, 1);
   res.status(204).send();
 };
+
+// Cleanup function for testing
+export const cleanup = () => {
+  stringData = [];
+};
